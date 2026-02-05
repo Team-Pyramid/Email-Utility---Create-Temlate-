@@ -1,0 +1,117 @@
+/* Enter your custom styles here */
+.sapUiSizeCompact .sapMBtn {
+    padding: 0.1875rem 0.187rem;
+}
+.sapUiSizeCompact.sapMDialog>.sapMDialogSection, .sapUiSizeCompact .sapMDialog>.sapMDialogSection {
+    padding: 10px;
+}
+
+.imgCls {
+    background-image: url("img/blacklogo.PNG");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/* 1) Never let editor content widen the page */
+#editor1{
+  margin: 0 auto;
+  overflow-x: hidden;
+}
+
+/* 2) Clamp anything pasted from Word */
+#editor1 *{
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+/* 3) Fix pasted tables forcing width */
+#editor1 table{
+  width: 100% !important;
+  max-width: 600px !important;
+  table-layout: fixed;         /* prevents wide cells from expanding */
+  border-collapse: collapse;
+}
+
+/* 4) Prevent long words/URLs from stretching cells */
+#editor1 td, #editor1 th{
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* 5) Clamp pasted images */
+#editor1 img{
+  max-width: 100% !important;
+  height: 18rem !important;
+}
+.EditContent{
+  max-width: 600px;
+  overflow-x: hidden;
+}
+
+.EditContent table{
+  width: 100% !important;
+  max-width: 100% !important;
+  table-layout: fixed;
+}
+
+img { display:block; border:0; max-width:100%; height:auto; line-height:100%; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; }
+
+
+table { width: 100%;  }
+
+/* 1) Never let editor content widen the page */
+#editor{
+  margin: 0 auto;
+  overflow-x: hidden;
+}
+
+/* 2) Clamp anything pasted from Word */
+#editor *{
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+/* 3) Fix pasted tables forcing width */
+#editor table{
+  width: 100% !important;
+  max-width: 600px !important;
+  table-layout: fixed;         /* prevents wide cells from expanding */
+  border-collapse: collapse;
+}
+
+/* 4) Prevent long words/URLs from stretching cells */
+#editor td, #editor1 th{
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+#editor img {
+  display:block;
+  border:0;
+  outline:none;
+  text-decoration:none;
+  -ms-interpolation-mode:bicubic;
+}
+
+
+.tntheadercss {
+    background-color: black !important;
+    border-top: 6px solid #FFFF00;
+}
+
+.titleDesignNew {
+    text-align: left;
+    font-size: large;
+    color: white !important;
+    margin-top: 2px;
+}
+.sapMSelectListItemBase {
+  font-size: 11px !important;
+}
+.sapMFlexBoxWrapNoWrap {
+  padding-left: 10px;
+}
+.sapUiSimpleFixFlex {
+  width:22rem;
+}

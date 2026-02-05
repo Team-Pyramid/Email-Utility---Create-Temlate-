@@ -1,0 +1,67 @@
+<mvc:View controllerName="project8.controller.View1"
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core"
+  xmlns:fb="sap.ui.comp.filterbar"
+  xmlns:f="sap.ui.layout.form"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns:tnt="sap.tnt"
+  height="100%">
+  <Page id="page" showHeader="true" showNavButton="false" enableScrolling="true">
+
+		<customHeader>
+			<tnt:ToolHeader id="pageHeader" class="sapUiTinyMargin tntheadercss">
+			  <Image id="idLogoImage" src="img/blacklogo.PNG" height="1.8rem" />
+			  <Label id="id_ToolLabel" text="Create Template" class="titleDesignNew" wrapping="false" />
+        <ToolbarSpacer id="id_header_spacer_right" />
+			</tnt:ToolHeader>
+      </customHeader>
+      <subHeader>
+          <Toolbar>
+            <Text text="Select Template:" class="sapUiTinyMarginEnd"/>
+
+            <Select
+              id="templateSelector"
+              change="onTemplateChange"
+              showSecondaryValues="true"
+              columnRatio="4:3"
+              items="{trData>/items}">
+              <core:ListItem
+                key="{trData>ID}"
+                text="{trData>ID}"
+                additionalText="{trData>BODY_TXT}"
+                  tooltip="{trData>ID} - {trData>BODY_TXT}" />
+            </Select>
+            <Button
+              id="idSaveTemp"
+              icon="sap-icon://save"
+              text="Save Template"
+              press="onSaveTemplate"
+              enabled="false"/>
+          </Toolbar>
+        </subHeader>
+    <!-- <HBox>
+        
+    </HBox> -->
+
+
+    <!-- 40-60 Layout -->
+    <content>
+    <HBox width="100%" class="sapUiMediumMarginTop">
+      <!-- HTML Code Viewer -->
+      <VBox width="40%" class="sapUiSmallMarginEnd">
+        <Text text="HTML Code (Auto Generated)" class="sapUiTinyMarginBottom"/>
+        <TextArea id="htmlCodeViewer" rows="30" editable="false" width="100%"/>
+      </VBox>
+
+      <!-- Rendered Output -->
+      <VBox width="60%">
+        <Text text="Rendered Output (This preview is editable. You may edit per your requirements. Simply copy paste will work.)" class="sapUiTinyMarginBottom"/>
+        <ScrollContainer height="600px" width="100%" vertical="true">
+            <core:HTML id="htmlRenderer"/>
+        </ScrollContainer> 
+      </VBox>
+    </HBox>
+
+  </content>
+  </Page>
+</mvc:View>

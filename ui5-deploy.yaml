@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://sap.github.io/ui5-tooling/schema/ui5.yaml.json
+
+specVersion: "3.1"
+metadata:
+  name: project8
+type: application
+builder:
+  resources:
+    excludes:
+      - /test/**
+      - /localService/**
+  customTasks:
+    - name: deploy-to-abap
+      afterTask: generateCachebusterInfo
+      configuration:
+        target:
+          destination: S4D_FIORI
+          url: http://s4d.autodesk.com:8000
+          client: '151'
+        app:
+          name: ZEMAILTEMPLATES
+          description: Email Utility - Create Templates
+          package: ZUT_EMAIL
+          transport: S4DK914220
+        exclude:
+          - /test/
